@@ -1,0 +1,10 @@
+metric,value
+accuracy,0.883495145631068
+precision_not_ok,1.0
+recall_not_ok,0.7551020408163265
+f1_not_ok,0.8604651162790697
+tn,54
+fp,0
+fn,12
+tp,37
+roc_auc,0.9508692365835223
